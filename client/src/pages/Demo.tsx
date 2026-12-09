@@ -464,7 +464,7 @@ export default function Demo() {
         </Link>
         <div className="w-px h-4 bg-border/50" />
         <div>
-          <div className="mono-label text-[0.6rem]">Interactive Demo · SocialSTGCNN · CVPR 2020</div>
+          <div className="mono-label text-[0.6rem]">Interactive Demo · Social-STGCNN · CVPR 2020</div>
           <div className="text-sm font-semibold hidden sm:block">Social Trajectory Prediction</div>
         </div>
         <div className="ml-auto flex items-center gap-2">
@@ -640,7 +640,7 @@ export default function Demo() {
               <Zap size={10} className="text-primary" /> About This Demo
             </div>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              Simulates the <span className="text-foreground font-medium">SocialSTGCNN</span> model from Dr. Mohamed's CVPR 2020 paper. Agents predict each other's trajectories using a spatio-temporal graph CNN with social force modeling.
+              Simulates the <span className="text-foreground font-medium">Social-STGCNN</span> model from Dr. Mohamed's CVPR 2020 paper. Agents predict each other's trajectories using a spatio-temporal graph CNN with social force modeling.
             </p>
           </div>
 
@@ -684,15 +684,15 @@ export default function Demo() {
             <div className="p-3 rounded bg-primary/5 border border-primary/15">
               <div className="mono-label text-[0.6rem] text-primary mb-1">Paper Reference</div>
               <div className="text-xs text-muted-foreground leading-relaxed">
-                Mohamed et al., "SocialSTGCNN," CVPR 2020. 900+ citations.
+                Mohamed et al., "Social-STGCNN," CVPR 2020. 1,500+ citations.
               </div>
               <a
-                href="https://scholar.google.com/citations?hl=en&user=FAOtbV4AAAAJ"
+                href="https://arxiv.org/abs/2002.11927"
                 target="_blank"
                 rel="noreferrer"
                 className="mt-2 flex items-center gap-1 text-xs text-primary hover:underline"
               >
-                View on Scholar <ChevronRight size={10} />
+                Read the paper <ChevronRight size={10} />
               </a>
             </div>
           </div>
