@@ -25,6 +25,7 @@ const OUT = path.resolve(
 // (title casing, venue label, arXiv/GitHub links, demo flag) — this is the
 // source of truth for curation; the generated .ts file is overwritten.
 const CURATED = [
+  { match: "mem++", title: "Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents", venue: "arXiv", link: "https://arxiv.org/abs/2610.02002", github: null, demo: false },
   { match: "egoinertia", title: "EgoInertia-MI: A Multimodal Egocentric Vision and IMU Benchmark for Motor Impairment Assessment", venue: "arXiv", link: "https://arxiv.org/abs/2607.03934", github: null, demo: false },
   { match: "pave: a cognitive", title: "PAVE: A Cognitive Architecture for Legitimate Violation in Generative Agent Societies", venue: "arXiv", link: "https://arxiv.org/abs/2605.19351", github: null, demo: false },
   { match: "egotraj", title: "EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction", venue: "ECCV", link: "https://arxiv.org/abs/2605.19004", github: null, demo: false },
@@ -42,6 +43,12 @@ const CURATED = [
   { match: "imu-based traffic", title: "An IMU-based Traffic and Road Condition Monitoring System", venue: "HardwareX", link: "https://www.sciencedirect.com/science/article/pii/S2468067218300543", github: null, demo: false },
   { match: "mcrm", title: "MCRM: Mother Compact Recurrent Memory", venue: "arXiv", link: "https://arxiv.org/abs/1808.02016", github: null, demo: false },
   { match: "locating an object", title: "Locating an Object in the Environment of a Motor Vehicle by an Ultrasonic Sensor System", venue: "DE Patent DE102017101476B3", link: "https://patents.google.com/patent/DE102017101476B3", github: null, demo: false },
+];
+
+// Papers to show even if Scholar hasn't indexed them yet. Added only when no
+// scraped row matches the same CURATED entry.
+const EXTRA = [
+  { year: "2026", match: "mem++", citations: null },
 ];
 
 function findOverride(title) {
@@ -119,7 +126,24 @@ async function fetchScholar() {
   });
 
   if (pubs.length === 0) throw new Error("Scholar returned 0 publications — likely blocked");
-  return { totalCitations, pubs };
+
+  // Scholar sometimes lists the same paper twice (preprint + venue version).
+  // Keep one row per title, preferring the one with more citations.
+  const byTitle = new Map();
+  for (const p of pubs) {
+    const key = p.title.toLowerCase();
+    const prev = byTitle.get(key);
+    if (!prev || (p.citations ?? -1) > (prev.citations ?? -1)) byTitle.set(key, p);
+  }
+  const deduped = pubs.filter((p) => byTitle.get(p.title.toLowerCase()) === p);
+
+  for (const ex of EXTRA) {
+    const ov = CURATED.find((c) => c.match === ex.match);
+    if (!ov || deduped.some((p) => p.title === ov.title)) continue;
+    deduped.unshift({ year: ex.year, title: ov.title, venue: ov.venue, citations: ex.citations, link: ov.link, demo: ov.demo, github: ov.github });
+  }
+
+  return { totalCitations, pubs: deduped };
 }
 
 function render({ totalCitations, pubs }) {

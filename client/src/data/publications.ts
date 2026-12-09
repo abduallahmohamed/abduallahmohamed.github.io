@@ -17,7 +17,7 @@ export interface Publication {
 export const staticTotalCitations = 1988;
 
 export const staticPublications: Publication[] = [
-  { year: "2026", title: "EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction", venue: "ECCV", citations: null, link: "https://arxiv.org/abs/2605.19004", demo: false, github: null },
+  { year: "2026", title: "Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2610.02002", demo: false, github: null },
   { year: "2026", title: "EgoInertia-MI: A Multimodal Egocentric Vision and IMU Benchmark for Motor Impairment Assessment", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2607.03934", demo: false, github: null },
   { year: "2026", title: "PAVE: A Cognitive Architecture for Legitimate Violation in Generative Agent Societies", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2605.19351", demo: false, github: null },
   { year: "2026", title: "EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction", venue: "ECCV", citations: 1, link: "https://arxiv.org/abs/2605.19004", demo: false, github: null },
