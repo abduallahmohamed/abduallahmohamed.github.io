@@ -231,10 +231,22 @@ const experience = [
     period: "Jun 2026 – Present",
     startYear: "2026",
     location: "Redmond, WA",
-    desc: "Own AI/ML strategy and roadmap for AIDAChip's AI-native chip-design platform, reporting to the CEO and leading a senior org of Principal and Senior Principal engineers and scientists. Designed the multi-agent architecture — specialist agents for spec, RTL, verification and layout sharing context across analog, digital and verification teams — cutting design cycle time by 40% and scaling to 100+ active chip designers, including on-prem air-gapped deployments. Also designed the organizational memory system (SOTA on LoCoMo, joint research with tier-1 universities), a knowledge-graph-grounded knowledge base, and the evaluation framework behind every model and agent release.",
-    tags: ["Agentic AI", "Multi-Agent Systems", "AI Memory", "Knowledge Graphs", "LLM Evaluation", "Chip Design Automation"],
+    desc: "Building the AI platform for semiconductor IP development. Own AI/ML strategy and roadmap, reporting to the CEO; built the AI/ML organization from scratch and own the AI budget. Designed and personally built the core stack: a multi-agent architecture with specialist agents for spec, RTL, verification and layout, plus organizational memory and a knowledge-graph-grounded knowledge base. Launched at 3 customers, now supporting 100+ chip-design engineers including on-prem air-gapped deployments, and cut design cycle time by 40%. Architected Mem++, a memory system giving agents lasting context across projects and teams (57.6 on OrgMemBench, +13.1 over the strongest baseline; 81.5 on LoCoMo), in joint research with university collaborators. Built a self-evolving agent mechanism that tunes the harness around each agent (model routing, token cost, MCP tools, skills), raising user sentiment 25–30% per release, and a self-governing code pipeline that cut PRs needing human review from ~70% to ~5%. Also designed the team's evaluation framework and privacy-preserving deployment monitoring.",
+    tags: ["Agentic AI", "Multi-Agent Systems", "AI Memory", "Self-Improving Agents", "Knowledge Graphs", "LLM Evaluation", "Chip Design Automation"],
     img: null,
     link: "https://www.aidachip.com/",
+    note: null,
+    simple: false,
+  },
+  {
+    title: "Visiting Scholar",
+    company: "UT Austin",
+    period: "2026 – Present",
+    startYear: "2026",
+    location: "Austin, TX",
+    desc: "Research on agentic AI, focusing on multi-agent architectures and persistent memory, and on evaluation methods for agent reasoning, memory, and collaboration.",
+    tags: ["Agentic AI", "Multi-Agent Systems", "Agent Memory", "Agent Evaluation"],
+    img: null,
     note: null,
     simple: false,
   },
@@ -244,7 +256,7 @@ const experience = [
     period: "2022 – 2026",
     startYear: "2022",
     location: "Redmond, WA",
-    desc: "Technical lead across 4+ product groups and 6+ teams. Research in outdoor/indoor motion tracking, fitness AI, SLAM pipelines, and non-visual localization for Smart Glasses and AR/VR devices. Launched VLMs for real-time contextual AI answering \"where are you\" and \"what are you looking at\" from egocentric sensor streams. Built an org-level self-improving agentic system that auto-resolves engineering issues, cutting days of work to hours, and architected multi-agent swarm models for motion tracking.",
+    desc: "Technical advisor across 4+ product groups and 6+ teams. Led an AI-first strategy using multi-agent swarm models for indoor and outdoor motion tracking in Smart Glasses and wearables. Built an organization-wide, self-improving agentic system that resolved engineering issues, cutting days of work to hours; automated hardware debugging with LLM-assisted root-cause analysis (hours to minutes); and built autonomous \"engineer persona\" agents that plan, debug, and iterate on development tasks. Research in outdoor/indoor motion tracking for fitness and navigation, fusing GNSS and maps with inertial signals, plus real-time SLAM, ML feature extraction, and non-visual localization for AR/VR. Applied VLMs to egocentric scene understanding and contextual AI.",
     tags: ["SLAM", "Sensor Fusion", "Edge AI", "LLM Agents", "VLMs", "AR/VR"],
     img: "https://d2xsxph8kpxj0f.cloudfront.net/310519663382653785/gKvNkkVqVoDXab76WfQ77g/meta-rl-work-2DBkzAbFzJEgSSj9BUK2sE.webp",
     note: null,
@@ -316,8 +328,8 @@ const expertise = [
   {
     icon: Cpu,
     label: "Agentic Systems",
-    desc: "Multi-agent architectures, organizational memory and knowledge-base systems, and evaluation frameworks for LLM agents — plus automated hardware debugging pipelines and autonomous engineer persona agents for complex multi-team environments.",
-    tags: ["LLM Agents", "AI Memory", "Knowledge Bases", "Agent Evaluation", "Auto-debugging"],
+    desc: "Parallel specialist-agent architectures with orchestration, planning, tool use (MCP) and human-in-the-loop control. Long-term memory and knowledge bases (RAG, knowledge graphs), self-improving agents that tune their own harness (model routing, token cost, tools, skills), and LLM evaluation with A/B testing and regression gates — taken to production, including on-prem and air-gapped.",
+    tags: ["Multi-Agent", "MCP", "AI Memory", "RAG & Knowledge Graphs", "Self-Improving Agents", "LLM Evaluation"],
   },
   {
     icon: Brain,
@@ -340,8 +352,8 @@ const expertise = [
   {
     icon: Users,
     label: "Technical Leadership",
-    desc: "VP of AI/ML at AIDAChip. Former tech lead across 4+ orgs and 6+ teams at Meta Reality Labs. Defining multi-year R&D roadmaps, AI/ML hiring, and cross-functional HW/SW/ML execution from research to product.",
-    tags: ["VP AI/ML", "R&D Roadmaps", "Team Building", "Cross-Functional"],
+    desc: "VP of AI/ML at AIDAChip: built the AI/ML org from scratch, owning hiring, the AI budget and the roadmap. Former technical advisor across 4+ product groups and 6+ teams at Meta Reality Labs. Multi-year R&D roadmaps, research-to-product execution across HW/SW/ML, and a verification-first engineering culture.",
+    tags: ["VP AI/ML", "R&D Roadmaps", "Team Building", "Research to Product"],
   },
 ];
 
@@ -559,6 +571,7 @@ export default function Home() {
                 />
                 <div>
                   <div className="mono-label mb-1">VP of AI/ML · AIDAChip</div>
+                  <div className="text-xs text-muted-foreground mono-label">Visiting Scholar · UT Austin</div>
                   <div className="text-xs text-muted-foreground mono-label">Previously: Principal Applied Research Scientist · Meta Reality Labs</div>
                 </div>
               </div>
@@ -568,8 +581,8 @@ export default function Home() {
                 <span className="text-muted-foreground">, PhD</span>
               </h1>
               <p className="text-base lg:text-lg text-muted-foreground leading-relaxed max-w-xl mb-8">
-                VP of AI/ML at <span className="text-foreground font-medium">AIDAChip </span>, building the AI platform for semiconductor IP development. Former Principal Research Scientist at <span className="text-foreground font-medium">Meta Reality Labs</span>.
-                Core expertise spans <span className="text-foreground/80">agentic AI &amp; LLM frameworks</span>, <span className="text-foreground/80">AI memory &amp; knowledge systems</span>,<span className="text-foreground/80">IMU &amp; multi-modal sensor fusion</span>, <span className="text-foreground/80">indoor/outdoor motion tracking</span>, <span className="text-foreground/80">SLAM &amp; non-visual localization</span>, and <span className="text-foreground/80">multi-agent trajectory prediction</span>.
+                VP of AI/ML at <span className="text-foreground font-medium">AIDAChip</span>, building the AI platform for semiconductor IP development, and Visiting Scholar at <span className="text-foreground font-medium">UT Austin</span>. Former Principal Applied Research Scientist at <span className="text-foreground font-medium">Meta Reality Labs</span>.
+                Core expertise spans <span className="text-foreground/80">agentic AI &amp; multi-agent systems</span>, <span className="text-foreground/80">LLM memory &amp; knowledge systems</span>, <span className="text-foreground/80">on-device ML</span>, <span className="text-foreground/80">IMU &amp; multi-modal sensor fusion</span>, <span className="text-foreground/80">indoor/outdoor motion tracking</span>, <span className="text-foreground/80">SLAM &amp; non-visual localization</span>, and <span className="text-foreground/80">multi-agent trajectory prediction</span>.
                 PhD, Electrical &amp; Computer Engineering — UT Austin.
               </p>
 
@@ -816,7 +829,7 @@ export default function Home() {
               <FadeIn>
                 <div>
                   <p className="text-muted-foreground text-sm leading-relaxed mb-8">
-                    Open to research collaborations, speaking engagements, and advisory opportunities in applied AI, sensor systems, and autonomous systems.
+                    Open to research collaborations, speaking engagements, and advisory opportunities in agentic AI, LLM memory, on-device ML, and sensor systems.
                   </p>
                   <div className="flex flex-col gap-4">
                     <a href="mailto:abduallahaom@gmail.com" aria-label="Email: abduallahaom@gmail.com" className="flex items-center gap-3 text-sm group">
