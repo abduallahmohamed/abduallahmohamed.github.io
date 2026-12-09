@@ -258,7 +258,7 @@ const experience = [
     location: "Redmond, WA",
     desc: "Technical advisor across 4+ product groups and 6+ teams. Led an AI-first strategy using multi-agent swarm models for indoor and outdoor motion tracking in Smart Glasses and wearables. Built an organization-wide, self-improving agentic system that resolved engineering issues, cutting days of work to hours; automated hardware debugging with LLM-assisted root-cause analysis (hours to minutes); and built autonomous \"engineer persona\" agents that plan, debug, and iterate on development tasks. Research in outdoor/indoor motion tracking for fitness and navigation, fusing GNSS and maps with inertial signals, plus real-time SLAM, ML feature extraction, and non-visual localization for AR/VR. Applied VLMs to egocentric scene understanding and contextual AI.",
     tags: ["SLAM", "Sensor Fusion", "Edge AI", "LLM Agents", "VLMs", "AR/VR"],
-    img: "https://d2xsxph8kpxj0f.cloudfront.net/310519663382653785/gKvNkkVqVoDXab76WfQ77g/meta-rl-work-2DBkzAbFzJEgSSj9BUK2sE.webp",
+    img: null,
     note: null,
     simple: false,
   },
@@ -508,7 +508,9 @@ export default function Home() {
     enabled: false,
   });
 
-  const publications: Publication[] = (scholarData?.publications as Publication[] | undefined) ?? staticPublications;
+  // The patent has its own card below the list, so keep it out of the paper list.
+  const publications: Publication[] = ((scholarData?.publications as Publication[] | undefined) ?? staticPublications)
+    .filter((p) => !/patent/i.test(p.venue));
   const totalCitations = scholarData?.totalCitations ?? staticTotalCitations;
   const isLoadingPublications = scholarLoading;
 
@@ -517,7 +519,7 @@ export default function Home() {
     { value: "15+", label: "Publications", href: "#publications" },
     { value: "5+", label: "Research Domains", href: null },
     { value: "1", label: "Patent", href: "https://patents.google.com/patent/DE102017101476B3" },
-    { value: "200+", label: "GitHub Stars", href: "https://github.com/abduallahmohamed" },
+    { value: "750+", label: "GitHub Stars", href: "https://github.com/abduallahmohamed" },
   ];
 
     return (
@@ -535,13 +537,6 @@ export default function Home() {
 
         {/* ── HERO ── */}
         <section id="about" aria-label="Introduction and profile" className="relative min-h-screen flex items-center overflow-hidden">
-          {/* Background image */}
-          <div
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-            style={{ backgroundImage: `url(https://d2xsxph8kpxj0f.cloudfront.net/310519663382653785/gKvNkkVqVoDXab76WfQ77g/hero-particle-graph-nZWiQzFWpC6CR9drSarzVs.webp)` }}
-            aria-hidden="true"
-            role="presentation"
-          />
           <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/30" />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
 
@@ -711,7 +706,7 @@ export default function Home() {
                 <h2 id="publications-heading" className="text-3xl lg:text-4xl font-bold">Publications</h2>
               </div>
               <p className="text-sm text-muted-foreground mb-10 ml-0 lg:ml-0">
-                {totalCitations.toLocaleString()}+ citations across CVPR, ECCV, ICCV, IEEE PerCom, and WACV.{" "}
+                {totalCitations.toLocaleString()}+ citations across CVPR, ECCV, ICCV, WACV, IEEE TPAMI, and IEEE PerCom.{" "}
                 <a href="https://scholar.google.com/citations?hl=en&user=FAOtbV4AAAAJ" target="_blank" rel="noreferrer" aria-label="View all publications on Google Scholar (opens in new tab)" className="text-primary hover:underline inline-flex items-center gap-1">
                   Google Scholar <ExternalLink size={11} aria-hidden="true" />
                 </a>
@@ -739,7 +734,7 @@ export default function Home() {
                         <span className="mono-label text-[0.6rem] px-2 py-0.5 rounded bg-primary/10 border border-primary/20 text-primary/80">{pub.venue}</span>
                         {pub.citations && (
                           <span className="mono-label text-[0.58rem] text-muted-foreground flex items-center gap-1">
-                            <Award size={9} aria-hidden="true" /> {pub.citations} citations
+                            <Award size={9} aria-hidden="true" /> {pub.citations} {pub.citations === 1 ? "citation" : "citations"}
                           </span>
                         )}
                         {pub.demo && (
