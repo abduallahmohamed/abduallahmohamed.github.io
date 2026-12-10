@@ -1,0 +1,6 @@
+# All crawlers, including AI agents and LLM crawlers, are welcome.
+# Plain-text summary for LLMs: https://abduallahmohamed.com/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://abduallahmohamed.com/sitemap.xml

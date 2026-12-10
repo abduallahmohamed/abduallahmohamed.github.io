@@ -1,0 +1,40 @@
+# Abduallah Mohamed, PhD
+
+> VP of AI/ML at AIDAChip, building the AI platform for semiconductor IP development, and Visiting Scholar at UT Austin. Previously Principal Applied Research Scientist at Meta Reality Labs (2022–2026). Works on agentic AI, multi-agent systems, LLM memory, on-device ML, sensor fusion and trajectory prediction. PhD in Electrical & Computer Engineering, UT Austin (2022). 15+ papers at CVPR, ECCV, ICCV, WACV and IEEE TPAMI; ~2,000 citations; 1 patent.
+
+This site (https://abduallahmohamed.com) is a single-page app, so its HTML is mostly JavaScript. This file is the plain-text summary for AI agents and LLMs. Based in Redmond, WA. Open to research collaboration, speaking and advisory work in agentic AI, LLM memory, on-device ML and sensor systems.
+
+## Profiles
+
+- [Website](https://abduallahmohamed.com/): portfolio, experience and publications
+- [Resume (PDF)](https://docs.google.com/document/d/1kjwufHH1gzeKYCvm9kC1PCGX4iw7XPuSqGwhofgA-ic/export?format=pdf): full, current resume
+- [Google Scholar](https://scholar.google.com/citations?hl=en&user=FAOtbV4AAAAJ): complete, up-to-date publication list and citation counts
+- [GitHub](https://github.com/abduallahmohamed): research code
+- [LinkedIn](https://www.linkedin.com/in/abduallah/)
+- Email: abduallahaom@gmail.com
+
+## Experience
+
+- VP of AI/ML, [AIDAChip](https://www.aidachip.com/) (Jun 2026–present): owns AI/ML strategy, roadmap and budget, reporting to the CEO; built the AI/ML org from scratch. Built a multi-agent chip-design platform (specialist agents for spec, RTL, verification and layout) with organizational memory and a knowledge-graph-grounded knowledge base. Launched at 3 customers with 100+ chip-design engineers, including air-gapped on-prem deployments; cut design cycle time 40%. Architected the Mem++ memory system. Built self-evolving agents and a self-governing code pipeline (PRs needing human review fell from ~70% to ~5%).
+- Visiting Scholar, UT Austin (2026–present): research on multi-agent architectures, persistent agent memory and agent evaluation.
+- Principal Applied Research Scientist, Meta Reality Labs (2022–2026): technical advisor across 4+ product groups and 6+ teams. Multi-agent swarm models for motion tracking, an org-wide self-improving agentic system for engineering issues, LLM-assisted hardware debugging, indoor/outdoor motion tracking for Smart Glasses and wearables, SLAM and non-visual localization for AR/VR.
+- PhD research internships at Meta, Apple and Intuitive Surgical (during PhD, 2017–2022).
+- R&D autonomous-driving algorithms at Avelabs (2016–2017) and Valeo (2015–2016; ultrasonic multi-object tracking, patented).
+- Software engineer, ITWorx (2014–2015). AR/VR startup co-founder and freelance ML consultant (2011–2014).
+
+## Selected publications
+
+- [Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents](https://arxiv.org/abs/2610.02002) (arXiv 2026)
+- [PAVE: A Cognitive Architecture for Legitimate Violation in Generative Agent Societies](https://arxiv.org/abs/2605.19351) (arXiv 2026)
+- [EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction](https://arxiv.org/abs/2605.19004) (ECCV 2026)
+- [iMotion-LLM: Instruction-Conditioned Trajectory Generation](https://arxiv.org/abs/2406.06211) (WACV 2026)
+- [A Review of Deep Learning for Video Captioning](https://doi.org/10.1109/TPAMI.2024.3522295) (IEEE TPAMI 2024)
+- [Social-Implicit: Rethinking Trajectory Prediction Evaluation and the Effectiveness of Implicit MLE](https://arxiv.org/abs/2203.03057) (ECCV 2022) — [code](https://github.com/abduallahmohamed/Social-Implicit)
+- [HAR-GCNN: Deep Graph CNNs for Human Activity Recognition from Highly Unlabeled Mobile Sensor Data](https://arxiv.org/abs/2203.03087) (IEEE PerCom Workshops 2022) — [code](https://github.com/abduallahmohamed/HAR-GCNN)
+- [Skeleton-Graph: Long-Term 3D Motion Prediction from 2D Observations Using Deep Spatio-Temporal Graph CNNs](https://arxiv.org/abs/2109.10257) (ICCV Workshops 2021) — [code](https://github.com/abduallahmohamed/Skeleton-Graph)
+- [Social-STGCNN: A Social Spatio-Temporal Graph Convolutional Neural Network for Human Trajectory Prediction](https://arxiv.org/abs/2002.11927) (CVPR 2020) — [code](https://github.com/abduallahmohamed/Social-STGCNN), [interactive demo](https://abduallahmohamed.com/demo)
+
+## Optional
+
+- [Patent DE102017101476B3](https://patents.google.com/patent/DE102017101476B3): locating an object around a motor vehicle with an ultrasonic sensor system (2018)
+- [PhD thesis: On the Motion and Action Prediction Using Deep Graph Models](https://repositories.lib.utexas.edu/handle/2152/115782) (UT Austin, 2022)

@@ -198,19 +198,18 @@ function Nav() {
       </nav>
 
       {/* Mobile top bar */}
-      <nav aria-label="Mobile site navigation" className="lg:hidden fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border/40 px-4 py-3 flex items-center justify-between">
+      <nav aria-label="Mobile site navigation" className="lg:hidden fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border/40 px-4 py-2.5 flex flex-col gap-1.5">
         <div>
-          <div className="mono-label text-[0.6rem]">Portfolio</div>
           <div className="text-sm font-bold">Abduallah Mohamed</div>
         </div>
-        <div className="flex gap-3">
+        <div className="flex justify-between gap-2">
           {sections.slice(0, 5).map((s, i) => (
             <button
               key={s}
               onClick={() => scrollTo(s)}
               aria-label={`Navigate to ${s} section`}
               aria-current={active === s ? "true" : undefined}
-              className={`text-[0.65rem] font-mono uppercase tracking-wider transition-colors ${
+              className={`shrink-0 text-[0.65rem] font-mono uppercase tracking-wider transition-colors ${
                 active === s ? "text-primary" : "text-muted-foreground"
               }`}
             >
@@ -231,7 +230,15 @@ const experience = [
     period: "Jun 2026 – Present",
     startYear: "2026",
     location: "Redmond, WA",
-    desc: "Building the AI platform for semiconductor IP development. Own AI/ML strategy and roadmap, reporting to the CEO; built the AI/ML organization from scratch and own the AI budget. Designed and personally built the core stack: a multi-agent architecture with specialist agents for spec, RTL, verification and layout, plus organizational memory and a knowledge-graph-grounded knowledge base. Launched at 3 customers, now supporting 100+ chip-design engineers including on-prem air-gapped deployments, and cut design cycle time by 40%. Architected Mem++, a memory system giving agents lasting context across projects and teams (57.6 on OrgMemBench, +13.1 over the strongest baseline; 81.5 on LoCoMo), in joint research with university collaborators. Built a self-evolving agent mechanism that tunes the harness around each agent (model routing, token cost, MCP tools, skills), raising user sentiment 25–30% per release, and a self-governing code pipeline that cut PRs needing human review from ~70% to ~5%. Also designed the team's evaluation framework and privacy-preserving deployment monitoring.",
+    desc: "Building the AI platform for semiconductor IP development. Own AI/ML strategy and roadmap, reporting to the CEO; built the AI/ML org from scratch and own the AI budget.",
+    bullets: [
+      "Designed and built the core stack: multi-agent architecture with specialist agents for spec, RTL, verification and layout, plus organizational memory and a knowledge-graph-grounded knowledge base.",
+      "Launched at 3 customers, supporting 100+ chip-design engineers, including on-prem air-gapped deployments. Cut design cycle time by 40%.",
+      "Architected Mem++, a memory system giving agents lasting context across projects and teams: 57.6 on OrgMemBench (+13.1 over the strongest baseline) and 81.5 on LoCoMo, with university collaborators.",
+      "Built self-evolving agents that tune their own harness (model routing, token cost, MCP tools, skills), raising user sentiment 25–30% per release.",
+      "Built a self-governing code pipeline that cut PRs needing human review from ~70% to ~5%.",
+      "Designed the team's evaluation framework and privacy-preserving deployment monitoring.",
+    ],
     tags: ["Agentic AI", "Multi-Agent Systems", "AI Memory", "Self-Improving Agents", "Knowledge Graphs", "LLM Evaluation", "Chip Design Automation"],
     img: null,
     link: "https://www.aidachip.com/",
@@ -256,7 +263,14 @@ const experience = [
     period: "2022 – 2026",
     startYear: "2022",
     location: "Redmond, WA",
-    desc: "Technical advisor across 4+ product groups and 6+ teams. Led an AI-first strategy using multi-agent swarm models for indoor and outdoor motion tracking in Smart Glasses and wearables. Built an organization-wide, self-improving agentic system that resolved engineering issues, cutting days of work to hours; automated hardware debugging with LLM-assisted root-cause analysis (hours to minutes); and built autonomous \"engineer persona\" agents that plan, debug, and iterate on development tasks. Research in outdoor/indoor motion tracking for fitness and navigation, fusing GNSS and maps with inertial signals, plus real-time SLAM, ML feature extraction, and non-visual localization for AR/VR. Applied VLMs to egocentric scene understanding and contextual AI.",
+    desc: "Technical advisor across 4+ product groups and 6+ teams, working on Smart Glasses, wearables and AR/VR.",
+    bullets: [
+      "Led an AI-first strategy using multi-agent swarm models for indoor and outdoor motion tracking.",
+      "Built an org-wide, self-improving agentic system that resolved engineering issues, cutting days of work to hours.",
+      "Automated hardware debugging with LLM-assisted root-cause analysis (hours to minutes), and built \"engineer persona\" agents that plan, debug and iterate on development tasks.",
+      "Indoor/outdoor motion tracking for fitness and navigation, fusing GNSS and maps with inertial signals on power-constrained devices.",
+      "Real-time SLAM, ML feature extraction and non-visual localization for AR/VR; applied VLMs to egocentric scene understanding.",
+    ],
     tags: ["SLAM", "Sensor Fusion", "Edge AI", "LLM Agents", "VLMs", "AR/VR"],
     img: null,
     note: null,
@@ -466,7 +480,17 @@ function ExperienceSection() {
                                 <MapPin size={9} />{job.location}
                               </span>
                             </div>
-                            <p className="text-sm text-muted-foreground leading-relaxed mb-3">{job.desc}</p>
+                            <p className="text-sm text-muted-foreground leading-relaxed mb-3 max-w-3xl">{job.desc}</p>
+                            {"bullets" in job && job.bullets && (
+                              <ul className="mb-4 max-w-3xl flex flex-col gap-2">
+                                {job.bullets.map((b) => (
+                                  <li key={b} className="flex gap-2.5 text-sm text-muted-foreground leading-relaxed">
+                                    <span className="mt-[0.55rem] w-1 h-1 rounded-full bg-primary/70 shrink-0" aria-hidden="true" />
+                                    <span>{b}</span>
+                                  </li>
+                                ))}
+                              </ul>
+                            )}
                             <div className="flex flex-wrap gap-1.5 items-center">
                               {job.tags.map((t) => (
                                 <span key={t} className="mono-label text-[0.58rem] px-2 py-0.5 rounded border border-border text-muted-foreground">
