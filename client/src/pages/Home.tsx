@@ -235,7 +235,7 @@ const experience = [
       "Designed and built the core stack: multi-agent architecture with specialist agents for spec, RTL, verification and layout, plus organizational memory and a knowledge-graph-grounded knowledge base.",
       "Launched at 3 customers, supporting 100+ chip-design engineers, including on-prem air-gapped deployments. Cut design cycle time by 40%.",
       "Architected Mem++, a memory system giving agents lasting context across projects and teams: 57.6 on OrgMemBench (+13.1 over the strongest baseline) and 81.5 on LoCoMo, with university collaborators.",
-      "Built self-evolving agents that tune their own harness (model routing, token cost, MCP tools, skills), raising user sentiment 25–30% per release.",
+      "Built self-evolving agents that tune their own harness (model routing, token cost, MCP tools, skills; Onus, arXiv 2026), raising user sentiment 25–30% per release.",
       "Built a self-governing code pipeline that cut PRs needing human review from ~70% to ~5%.",
       "Designed the team's evaluation framework and privacy-preserving deployment monitoring.",
     ],
