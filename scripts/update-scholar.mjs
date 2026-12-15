@@ -25,6 +25,7 @@ const OUT = path.resolve(
 // (title casing, venue label, arXiv/GitHub links, demo flag) — this is the
 // source of truth for curation; the generated .ts file is overwritten.
 const CURATED = [
+  { match: "onus: guilty", title: "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers", venue: "arXiv", link: "https://arxiv.org/abs/2612.21080", github: "https://github.com/AIDAChip-Inc/Onus", demo: false },
   { match: "mem++", title: "Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents", venue: "arXiv", link: "https://arxiv.org/abs/2610.02002", github: null, demo: false },
   { match: "egoinertia", title: "EgoInertia-MI: A Multimodal Egocentric Vision and IMU Benchmark for Motor Impairment Assessment", venue: "arXiv", link: "https://arxiv.org/abs/2607.03934", github: null, demo: false },
   { match: "pave: a cognitive", title: "PAVE: A Cognitive Architecture for Legitimate Violation in Generative Agent Societies", venue: "arXiv", link: "https://arxiv.org/abs/2605.19351", github: null, demo: false },
@@ -48,7 +49,9 @@ const CURATED = [
 // Papers to show even if Scholar hasn't indexed them yet. Added only when no
 // scraped row matches the same CURATED entry.
 const EXTRA = [
+  // Each one is added to the top, so list the newest last.
   { year: "2026", match: "mem++", citations: null },
+  { year: "2026", match: "onus: guilty", citations: null },
 ];
 
 function findOverride(title) {
