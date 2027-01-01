@@ -12,6 +12,7 @@ import {
   ExternalLink, ChevronRight, Award, Cpu, Brain,
   Layers, Radio, MapPin, ArrowRight, Users
 } from "lucide-react";
+import { CompanyLogo } from "@/components/CompanyLogo";
 // Publication data (auto-refreshed monthly by scripts/update-scholar.mjs)
 import { staticPublications, staticTotalCitations, type Publication } from "@/data/publications";
 
@@ -453,9 +454,10 @@ function ExperienceSection() {
 
                     {job.simple ? (
                       /* Simple one-liner for internships */
-                      <div className="bg-card/60 border border-border/40 rounded-lg px-5 py-3 flex flex-wrap items-center gap-3">
+                      <div className="group bg-card/60 border border-border/40 rounded-lg px-5 py-3 flex flex-wrap items-center gap-3">
                         <span className="font-semibold text-sm">{job.title}</span>
                         <span className="mono-label text-[0.6rem] px-2 py-0.5 rounded bg-primary/10 border border-primary/20 text-primary/80">{job.company}</span>
+                        <CompanyLogo company={job.company} />
                         {job.note && (
                           <span className="mono-label text-[0.58rem] px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20 text-amber-400/80">{job.note}</span>
                         )}
@@ -464,12 +466,13 @@ function ExperienceSection() {
                       </div>
                     ) : (
                       /* Full card */
-                      <div className="card-hover bg-card rounded-lg p-6">
+                      <div className="group card-hover bg-card rounded-lg p-6">
                         <div className="flex flex-col lg:flex-row lg:items-start gap-4">
                           <div className="flex-1">
                             <div className="flex flex-wrap items-center gap-3 mb-1">
                               <h3 className="font-bold text-base">{job.title}</h3>
                               <span className="mono-label text-[0.6rem] px-2 py-0.5 rounded bg-primary/10 border border-primary/20 text-primary/80">{job.company}</span>
+                              <CompanyLogo company={job.company} />
                               {job.note && (
                                 <span className="mono-label text-[0.58rem] px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20 text-amber-400/80">{job.note}</span>
                               )}
@@ -867,7 +870,11 @@ export default function Home() {
                 </div>
                 <div>
                   <div className="mono-label mb-3">Research Focus</div>
-                  <p className="text-sm text-muted-foreground">Trajectory prediction for autonomous and non-autonomous objects. Member of the Mobile Automation and Sensing Systems (MASS) lab.</p>
+                  <p className="text-sm text-muted-foreground">
+                    Agentic AI: multi-agent systems, long-term memory for agents, agents that improve themselves, and how to evaluate them.
+                    Also motion tracking and motion prediction from inertial and other non-visual sensors.
+                  </p>
+                  <p className="text-xs text-muted-foreground mt-2">PhD work: trajectory prediction for autonomous and non-autonomous objects, in the Mobile Automation and Sensing Systems (MASS) lab.</p>
                 </div>
               </div>
             </FadeIn>
