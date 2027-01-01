@@ -739,13 +739,13 @@ export default function Home() {
 
             {/* Book: hand-written here, not in data/publications.ts (that file is regenerated monthly) */}
             <FadeIn>
-              <div className="card-hover bg-card rounded-lg px-5 py-5 mb-6 border border-primary/30">
+              <div className="rounded-lg px-5 py-5 mb-6 border border-primary/40 bg-primary/10 hover:border-primary/60 transition-colors">
                 <div className="flex items-start gap-4">
                   <div className="shrink-0 w-12 flex justify-center pt-0.5">
                     <BookOpen size={22} aria-hidden="true" className="text-primary" />
                   </div>
                   <div className="flex-1 min-w-0">
-                    <div className="mono-label text-[0.6rem] text-primary/70 mb-1">Book · 2026</div>
+                    <div className="mono-label text-[0.6rem] text-primary mb-1">Book · 2026</div>
                     <a
                       href="https://abduallahmohamed.com/nvmt/"
                       aria-label="The Field Guide to Non-Visual Motion Tracking: book website"
