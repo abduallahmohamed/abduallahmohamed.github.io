@@ -250,7 +250,7 @@ const experience = [
     company: "UT Austin",
     period: "2026 – Present",
     startYear: "2026",
-    location: "Austin, TX",
+    location: "Remote",
     desc: "Research on agentic AI, focusing on multi-agent architectures and persistent memory, and on evaluation methods for agent reasoning, memory, and collaboration.",
     tags: ["Agentic AI", "Multi-Agent Systems", "Agent Memory", "Agent Evaluation"],
     img: null,
@@ -340,6 +340,13 @@ const experience = [
 
 const expertise = [
   {
+    icon: Users,
+    label: "Technical Leadership",
+    wide: true, // full-width card at the top of the grid
+    desc: "VP of AI/ML at AIDAChip: built the AI/ML org from scratch, owning hiring, the AI budget and the roadmap. Former technical advisor across 4+ product groups and 6+ teams at Meta Reality Labs. Multi-year R&D roadmaps, research-to-product execution across HW/SW/ML, and a verification-first engineering culture.",
+    tags: ["VP AI/ML", "R&D Roadmaps", "Team Building", "Research to Product"],
+  },
+  {
     icon: Cpu,
     label: "Agentic Systems",
     desc: "Parallel specialist-agent architectures with orchestration, planning, tool use (MCP) and human-in-the-loop control. Long-term memory and knowledge bases (RAG, knowledge graphs), self-improving agents that tune their own harness (model routing, token cost, tools, skills), and LLM evaluation with A/B testing and regression gates — taken to production, including on-prem and air-gapped.",
@@ -362,12 +369,6 @@ const expertise = [
     label: "Sensors",
     desc: "Full-stack sensor system development from signal quality assessment to application abstraction. IMU, GNSS, magnetometers, ultrasonic.",
     tags: ["IMU", "GNSS", "Magnetometers", "Ultrasonic"],
-  },
-  {
-    icon: Users,
-    label: "Technical Leadership",
-    desc: "VP of AI/ML at AIDAChip: built the AI/ML org from scratch, owning hiring, the AI budget and the roadmap. Former technical advisor across 4+ product groups and 6+ teams at Meta Reality Labs. Multi-year R&D roadmaps, research-to-product execution across HW/SW/ML, and a verification-first engineering culture.",
-    tags: ["VP AI/ML", "R&D Roadmaps", "Team Building", "Research to Product"],
   },
 ];
 
@@ -690,7 +691,7 @@ export default function Home() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
               {expertise.map((item, i) => (
-                <FadeIn key={item.label} delay={i * 0.1}>
+                <FadeIn key={item.label} delay={i * 0.1} className={"wide" in item && item.wide ? "md:col-span-2" : ""}>
                   <div className="card-hover bg-card rounded-lg p-6 h-full">
                     <div className="flex items-start gap-4">
                       <div className="p-2.5 rounded bg-primary/10 border border-primary/20 shrink-0">
