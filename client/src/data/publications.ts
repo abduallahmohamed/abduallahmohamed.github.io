@@ -14,26 +14,28 @@ export interface Publication {
   demo: boolean;
 }
 
-export const staticTotalCitations = 1988;
+export const staticTotalCitations = 2140;
 
 export const staticPublications: Publication[] = [
   { year: "2026", title: "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2612.21080", demo: false, github: "https://github.com/AIDAChip-Inc/Onus" },
-  { year: "2026", title: "Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2610.02002", demo: false, github: null },
-  { year: "2026", title: "EgoInertia-MI: A Multimodal Egocentric Vision and IMU Benchmark for Motor Impairment Assessment", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2607.03934", demo: false, github: null },
+  { year: "2026", title: "HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2612.17691", demo: false, github: null },
+  { year: "2026", title: "Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents", venue: "arXiv", citations: 5, link: "https://arxiv.org/abs/2610.02002", demo: false, github: "https://github.com/AIDAChip-Inc/mem-plus-plus" },
+  { year: "2026", title: "EgoInertia-MI: A Multimodal Egocentric Vision and IMU Benchmark for Motor Impairment Assessment", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2607.03934", demo: false, github: "https://github.com/fatemah-alh/EgoInertia-MI" },
   { year: "2026", title: "PAVE: A Cognitive Architecture for Legitimate Violation in Generative Agent Societies", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2605.19351", demo: false, github: null },
-  { year: "2026", title: "EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction", venue: "ECCV", citations: 1, link: "https://arxiv.org/abs/2605.19004", demo: false, github: null },
-  { year: "2026", title: "iMotion-LLM: Instruction-Conditioned Trajectory Generation", venue: "WACV", citations: 7, link: "https://arxiv.org/abs/2406.06211", demo: false, github: null },
-  { year: "2024", title: "A Review of Deep Learning for Video Captioning", venue: "IEEE TPAMI", citations: 84, link: "https://doi.org/10.1109/TPAMI.2024.3522295", demo: false, github: null },
-  { year: "2023", title: "FollowMe: Vehicle Behaviour Prediction in Autonomous Vehicle Settings", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2304.06121", demo: false, github: null },
-  { year: "2022", title: "Social-Implicit: Rethinking Trajectory Prediction Evaluation and The Effectiveness of Implicit MLE", venue: "ECCV", citations: 179, link: "https://arxiv.org/abs/2203.03057", demo: false, github: "https://github.com/abduallahmohamed/Social-Implicit" },
-  { year: "2022", title: "HAR-GCNN: Deep Graph CNNs for Human Activity Recognition From Highly Unlabeled Mobile Sensor Data", venue: "IEEE PerCom", citations: 46, link: "https://arxiv.org/abs/2203.03087", demo: false, github: "https://github.com/abduallahmohamed/HAR-GCNN" },
+  { year: "2026", title: "EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction", venue: "ECCV", citations: 4, link: "https://arxiv.org/abs/2605.19004", demo: false, github: "https://github.com/yehiahmad/EgoTraj" },
+  { year: "2026", title: "iMotion-LLM: Instruction-Conditioned Trajectory Generation", venue: "WACV", citations: 12, link: "https://arxiv.org/abs/2406.06211", demo: false, github: "https://github.com/Vision-CAIR/iMotion-LLM" },
+  { year: "2024", title: "A Review of Deep Learning for Video Captioning", venue: "IEEE TPAMI", citations: 94, link: "https://doi.org/10.1109/TPAMI.2024.3522295", demo: false, github: null },
+  { year: "2023", title: "FollowMe: Vehicle Behaviour Prediction in Autonomous Vehicle Settings", venue: "arXiv", citations: null, link: "https://arxiv.org/abs/2304.06121", demo: false, github: "https://github.com/abduallahmohamed/FollowMe" },
+  { year: "2022", title: "Social-Implicit: Rethinking Trajectory Prediction Evaluation and The Effectiveness of Implicit MLE", venue: "ECCV", citations: 196, link: "https://arxiv.org/abs/2203.03057", demo: false, github: "https://github.com/abduallahmohamed/Social-Implicit" },
+  { year: "2022", title: "HAR-GCNN: Deep Graph CNNs for Human Activity Recognition From Highly Unlabeled Mobile Sensor Data", venue: "IEEE PerCom", citations: 48, link: "https://arxiv.org/abs/2203.03087", demo: false, github: "https://github.com/abduallahmohamed/HAR-GCNN" },
   { year: "2022", title: "On the Motion and Action Prediction Using Deep Graph Models (PhD Thesis)", venue: "UT Austin", citations: null, link: "https://repositories.lib.utexas.edu/handle/2152/115782", demo: false, github: null },
   { year: "2021", title: "Skeleton-Graph: Long-Term 3D Motion Prediction From 2D Observations Using Deep Spatio-Temporal Graph CNNs", venue: "ICCV Workshop", citations: 14, link: "https://arxiv.org/abs/2109.10257", demo: false, github: "https://github.com/abduallahmohamed/Skeleton-Graph" },
   { year: "2021", title: "Putting SOTIF into Practice: Safety Critical Event Detection Using Predictive Models", venue: "SAE Technical Paper", citations: 14, link: "https://www.sae.org/publications/technical-papers/content/2021-01-0196/", demo: false, github: null },
   { year: "2020", title: "Inner Ensemble Networks: Average Ensemble as an Effective Regularizer", venue: "arXiv", citations: 1, link: "https://arxiv.org/abs/2006.08305", demo: false, github: "https://github.com/abduallahmohamed/inner_ensemble_nets" },
-  { year: "2020", title: "Social-STGCNN: A Social Spatio-Temporal Graph Convolutional Neural Network for Human Trajectory Prediction", venue: "CVPR", citations: 1546, link: "https://arxiv.org/abs/2002.11927", demo: true, github: "https://github.com/abduallahmohamed/Social-STGCNN" },
-  { year: "2019", title: "Physics Informed Data Driven Model for Flood Prediction: Application of Deep Learning in Prediction of Urban Flood Development", venue: "arXiv", citations: 51, link: "https://arxiv.org/abs/1908.10312", demo: false, github: null },
+  { year: "2020", title: "Social-STGCNN: A Social Spatio-Temporal Graph Convolutional Neural Network for Human Trajectory Prediction", venue: "CVPR", citations: 1655, link: "https://arxiv.org/abs/2002.11927", demo: true, github: "https://github.com/abduallahmohamed/Social-STGCNN" },
+  { year: "2019", title: "Physics Informed Data Driven Model for Flood Prediction: Application of Deep Learning in Prediction of Urban Flood Development", venue: "arXiv", citations: 52, link: "https://arxiv.org/abs/1908.10312", demo: false, github: null },
   { year: "2018", title: "An IMU-based Traffic and Road Condition Monitoring System", venue: "HardwareX", citations: 41, link: "https://www.sciencedirect.com/science/article/pii/S2468067218300543", demo: false, github: null },
-  { year: "2018", title: "MCRM: Mother Compact Recurrent Memory", venue: "arXiv", citations: 1, link: "https://arxiv.org/abs/1808.02016", demo: false, github: null },
+  { year: "2018", title: "MCRM: Mother Compact Recurrent Memory", venue: "arXiv", citations: 1, link: "https://arxiv.org/abs/1808.02016", demo: false, github: "https://github.com/abduallahmohamed/MCRM" },
   { year: "2018", title: "Locating an Object in the Environment of a Motor Vehicle by an Ultrasonic Sensor System", venue: "DE Patent DE102017101476B3", citations: null, link: "https://patents.google.com/patent/DE102017101476B3", demo: false, github: null },
+  { year: "—", title: "Rational Rotations Have Prime Factors: A Machine-Checked Proof and an Exact Rotation Library", venue: "—", citations: null, link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FAOtbV4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=FAOtbV4AAAAJ:L8Ckcad2t8MC", demo: false, github: null },
 ];
