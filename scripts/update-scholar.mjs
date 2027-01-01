@@ -26,13 +26,13 @@ const OUT = path.resolve(
 // source of truth for curation; the generated .ts file is overwritten.
 const CURATED = [
   { match: "onus: guilty", title: "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers", venue: "arXiv", link: "https://arxiv.org/abs/2612.21080", github: "https://github.com/AIDAChip-Inc/Onus", demo: false },
-  { match: "mem++", title: "Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents", venue: "arXiv", link: "https://arxiv.org/abs/2610.02002", github: null, demo: false },
-  { match: "egoinertia", title: "EgoInertia-MI: A Multimodal Egocentric Vision and IMU Benchmark for Motor Impairment Assessment", venue: "arXiv", link: "https://arxiv.org/abs/2607.03934", github: null, demo: false },
+  { match: "mem++", title: "Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents", venue: "arXiv", link: "https://arxiv.org/abs/2610.02002", github: "https://github.com/AIDAChip-Inc/mem-plus-plus", demo: false },
+  { match: "egoinertia", title: "EgoInertia-MI: A Multimodal Egocentric Vision and IMU Benchmark for Motor Impairment Assessment", venue: "arXiv", link: "https://arxiv.org/abs/2607.03934", github: "https://github.com/fatemah-alh/EgoInertia-MI", demo: false },
   { match: "pave: a cognitive", title: "PAVE: A Cognitive Architecture for Legitimate Violation in Generative Agent Societies", venue: "arXiv", link: "https://arxiv.org/abs/2605.19351", github: null, demo: false },
-  { match: "egotraj", title: "EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction", venue: "ECCV", link: "https://arxiv.org/abs/2605.19004", github: null, demo: false },
-  { match: "imotion-llm", title: "iMotion-LLM: Instruction-Conditioned Trajectory Generation", venue: "WACV", link: "https://arxiv.org/abs/2406.06211", github: null, demo: false },
+  { match: "egotraj", title: "EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction", venue: "ECCV", link: "https://arxiv.org/abs/2605.19004", github: "https://github.com/yehiahmad/EgoTraj", demo: false },
+  { match: "imotion-llm", title: "iMotion-LLM: Instruction-Conditioned Trajectory Generation", venue: "WACV", link: "https://arxiv.org/abs/2406.06211", github: "https://github.com/Vision-CAIR/iMotion-LLM", demo: false },
   { match: "video captioning", title: "A Review of Deep Learning for Video Captioning", venue: "IEEE TPAMI", link: "https://doi.org/10.1109/TPAMI.2024.3522295", github: null, demo: false },
-  { match: "followme", title: "FollowMe: Vehicle Behaviour Prediction in Autonomous Vehicle Settings", venue: "arXiv", link: "https://arxiv.org/abs/2304.06121", github: null, demo: false },
+  { match: "followme", title: "FollowMe: Vehicle Behaviour Prediction in Autonomous Vehicle Settings", venue: "arXiv", link: "https://arxiv.org/abs/2304.06121", github: "https://github.com/abduallahmohamed/FollowMe", demo: false },
   { match: "social-implicit", title: "Social-Implicit: Rethinking Trajectory Prediction Evaluation and The Effectiveness of Implicit MLE", venue: "ECCV", link: "https://arxiv.org/abs/2203.03057", github: "https://github.com/abduallahmohamed/Social-Implicit", demo: false },
   { match: "har-gcnn", title: "HAR-GCNN: Deep Graph CNNs for Human Activity Recognition From Highly Unlabeled Mobile Sensor Data", venue: "IEEE PerCom", link: "https://arxiv.org/abs/2203.03087", github: "https://github.com/abduallahmohamed/HAR-GCNN", demo: false },
   { match: "motion and action prediction", title: "On the Motion and Action Prediction Using Deep Graph Models (PhD Thesis)", venue: "UT Austin", link: "https://repositories.lib.utexas.edu/handle/2152/115782", github: null, demo: false },
@@ -42,7 +42,7 @@ const CURATED = [
   { match: "inner ensemble", title: "Inner Ensemble Networks: Average Ensemble as an Effective Regularizer", venue: "arXiv", link: "https://arxiv.org/abs/2006.08305", github: "https://github.com/abduallahmohamed/inner_ensemble_nets", demo: false },
   { match: "physics informed", title: "Physics Informed Data Driven Model for Flood Prediction: Application of Deep Learning in Prediction of Urban Flood Development", venue: "arXiv", link: "https://arxiv.org/abs/1908.10312", github: null, demo: false },
   { match: "imu-based traffic", title: "An IMU-based Traffic and Road Condition Monitoring System", venue: "HardwareX", link: "https://www.sciencedirect.com/science/article/pii/S2468067218300543", github: null, demo: false },
-  { match: "mcrm", title: "MCRM: Mother Compact Recurrent Memory", venue: "arXiv", link: "https://arxiv.org/abs/1808.02016", github: null, demo: false },
+  { match: "mcrm", title: "MCRM: Mother Compact Recurrent Memory", venue: "arXiv", link: "https://arxiv.org/abs/1808.02016", github: "https://github.com/abduallahmohamed/MCRM", demo: false },
   { match: "locating an object", title: "Locating an Object in the Environment of a Motor Vehicle by an Ultrasonic Sensor System", venue: "DE Patent DE102017101476B3", link: "https://patents.google.com/patent/DE102017101476B3", github: null, demo: false },
 ];
 

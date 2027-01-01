@@ -29,10 +29,10 @@ This site (https://abduallahmohamed.com) is a single-page app, so its HTML is mo
 ## Selected publications
 
 - [Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers](https://arxiv.org/abs/2612.21080) (arXiv 2026) — [code](https://github.com/AIDAChip-Inc/Onus)
-- [Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents](https://arxiv.org/abs/2610.02002) (arXiv 2026)
+- [Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents](https://arxiv.org/abs/2610.02002) (arXiv 2026) — [code](https://github.com/AIDAChip-Inc/mem-plus-plus)
 - [PAVE: A Cognitive Architecture for Legitimate Violation in Generative Agent Societies](https://arxiv.org/abs/2605.19351) (arXiv 2026)
-- [EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction](https://arxiv.org/abs/2605.19004) (ECCV 2026)
-- [iMotion-LLM: Instruction-Conditioned Trajectory Generation](https://arxiv.org/abs/2406.06211) (WACV 2026)
+- [EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction](https://arxiv.org/abs/2605.19004) (ECCV 2026) — [code](https://github.com/yehiahmad/EgoTraj)
+- [iMotion-LLM: Instruction-Conditioned Trajectory Generation](https://arxiv.org/abs/2406.06211) (WACV 2026) — [code](https://github.com/Vision-CAIR/iMotion-LLM)
 - [A Review of Deep Learning for Video Captioning](https://doi.org/10.1109/TPAMI.2024.3522295) (IEEE TPAMI 2024)
 - [Social-Implicit: Rethinking Trajectory Prediction Evaluation and the Effectiveness of Implicit MLE](https://arxiv.org/abs/2203.03057) (ECCV 2022) — [code](https://github.com/abduallahmohamed/Social-Implicit)
 - [HAR-GCNN: Deep Graph CNNs for Human Activity Recognition from Highly Unlabeled Mobile Sensor Data](https://arxiv.org/abs/2203.03087) (IEEE PerCom Workshops 2022) — [code](https://github.com/abduallahmohamed/HAR-GCNN)
