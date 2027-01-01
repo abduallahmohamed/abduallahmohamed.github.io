@@ -737,6 +737,45 @@ export default function Home() {
               </p>
             </FadeIn>
 
+            {/* Book: hand-written here, not in data/publications.ts (that file is regenerated monthly) */}
+            <FadeIn>
+              <div className="card-hover bg-card rounded-lg px-5 py-5 mb-6 border border-primary/30">
+                <div className="flex items-start gap-4">
+                  <div className="shrink-0 w-12 flex justify-center pt-0.5">
+                    <BookOpen size={22} aria-hidden="true" className="text-primary" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <div className="mono-label text-[0.6rem] text-primary/70 mb-1">Book · 2026</div>
+                    <a
+                      href="https://abduallahmohamed.com/nvmt/"
+                      aria-label="The Field Guide to Non-Visual Motion Tracking: book website"
+                      className="text-base font-semibold leading-snug hover:text-primary transition-colors block"
+                    >
+                      The Field Guide to Non-Visual Motion Tracking: From Sensors to Self-Improving Systems
+                    </a>
+                    <p className="text-sm text-muted-foreground mt-1.5">
+                      With Christian Claudel. 742 pages on tracking position and heading without a camera: inertial sensors, GPS,
+                      sensor fusion, learned motion models and AI agents, with all code open source.
+                    </p>
+                    <div className="flex flex-wrap items-center gap-2 mt-3">
+                      <a href="https://abduallahmohamed.com/nvmt/" className="mono-label text-[0.6rem] px-2 py-0.5 rounded bg-primary/10 border border-primary/20 text-primary/80 hover:bg-primary/20 transition-colors">
+                        Read free online
+                      </a>
+                      <a href="https://www.amazon.com/dp/B0HXDVM5HX" target="_blank" rel="noreferrer" aria-label="Paperback on Amazon, black-and-white edition (opens in new tab)" className="mono-label text-[0.6rem] px-2 py-0.5 rounded bg-amber-500/15 border border-amber-500/30 text-amber-400 hover:bg-amber-500/25 transition-colors">
+                        Paperback · black and white
+                      </a>
+                      <a href="https://www.amazon.com/dp/B0HXDWRL1S" target="_blank" rel="noreferrer" aria-label="Paperback on Amazon, color edition (opens in new tab)" className="mono-label text-[0.6rem] px-2 py-0.5 rounded bg-amber-500/15 border border-amber-500/30 text-amber-400 hover:bg-amber-500/25 transition-colors">
+                        Paperback · color
+                      </a>
+                      <a href="https://github.com/abduallahmohamed/nvmt" target="_blank" rel="noreferrer" aria-label="Book code on GitHub (opens in new tab)" className="mono-label text-[0.6rem] px-2 py-0.5 rounded bg-muted/40 border border-border text-muted-foreground flex items-center gap-1 hover:text-foreground transition-colors">
+                        <Github size={9} aria-hidden="true" /> Code
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </FadeIn>
+
             <div className="flex flex-col gap-3">
               {publications.map((pub, i) => (
                 <FadeIn key={i} delay={i * 0.05}>
