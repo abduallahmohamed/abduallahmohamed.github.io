@@ -867,7 +867,11 @@ export default function Home() {
                 </div>
                 <div>
                   <div className="mono-label mb-3">Research Focus</div>
-                  <p className="text-sm text-muted-foreground">Trajectory prediction for autonomous and non-autonomous objects. Member of the Mobile Automation and Sensing Systems (MASS) lab.</p>
+                  <p className="text-sm text-muted-foreground">
+                    Agentic AI: multi-agent systems, long-term memory for agents, agents that improve themselves, and how to evaluate them.
+                    Also motion tracking and motion prediction from inertial and other non-visual sensors.
+                  </p>
+                  <p className="text-xs text-muted-foreground mt-2">PhD work: trajectory prediction for autonomous and non-autonomous objects, in the Mobile Automation and Sensing Systems (MASS) lab.</p>
                 </div>
               </div>
             </FadeIn>
