@@ -12,6 +12,7 @@ import {
   ExternalLink, ChevronRight, Award, Cpu, Brain,
   Layers, Radio, MapPin, ArrowRight, Users
 } from "lucide-react";
+import { CompanyLogo } from "@/components/CompanyLogo";
 // Publication data (auto-refreshed monthly by scripts/update-scholar.mjs)
 import { staticPublications, staticTotalCitations, type Publication } from "@/data/publications";
 
@@ -453,9 +454,10 @@ function ExperienceSection() {
 
                     {job.simple ? (
                       /* Simple one-liner for internships */
-                      <div className="bg-card/60 border border-border/40 rounded-lg px-5 py-3 flex flex-wrap items-center gap-3">
+                      <div className="group bg-card/60 border border-border/40 rounded-lg px-5 py-3 flex flex-wrap items-center gap-3">
                         <span className="font-semibold text-sm">{job.title}</span>
                         <span className="mono-label text-[0.6rem] px-2 py-0.5 rounded bg-primary/10 border border-primary/20 text-primary/80">{job.company}</span>
+                        <CompanyLogo company={job.company} />
                         {job.note && (
                           <span className="mono-label text-[0.58rem] px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20 text-amber-400/80">{job.note}</span>
                         )}
@@ -464,12 +466,13 @@ function ExperienceSection() {
                       </div>
                     ) : (
                       /* Full card */
-                      <div className="card-hover bg-card rounded-lg p-6">
+                      <div className="group card-hover bg-card rounded-lg p-6">
                         <div className="flex flex-col lg:flex-row lg:items-start gap-4">
                           <div className="flex-1">
                             <div className="flex flex-wrap items-center gap-3 mb-1">
                               <h3 className="font-bold text-base">{job.title}</h3>
                               <span className="mono-label text-[0.6rem] px-2 py-0.5 rounded bg-primary/10 border border-primary/20 text-primary/80">{job.company}</span>
+                              <CompanyLogo company={job.company} />
                               {job.note && (
                                 <span className="mono-label text-[0.58rem] px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20 text-amber-400/80">{job.note}</span>
                               )}
