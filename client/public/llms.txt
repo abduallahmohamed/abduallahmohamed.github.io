@@ -1,6 +1,6 @@
 # Abduallah Mohamed, PhD
 
-> VP of AI/ML at AIDAChip, building the AI platform for semiconductor IP development, and Visiting Scholar at UT Austin. Previously Principal Applied Research Scientist at Meta Reality Labs (2022–2026). Works on agentic AI, multi-agent systems, LLM memory, on-device ML, sensor fusion and trajectory prediction. PhD in Electrical & Computer Engineering, UT Austin (2022). 15+ papers at CVPR, ECCV, ICCV, WACV and IEEE TPAMI; ~2,000 citations; 1 patent.
+> VP of AI/ML at AIDAChip, building the AI platform for semiconductor IP development, and Visiting Scholar at UT Austin. Previously Principal Applied Research Scientist at Meta Reality Labs (2022–2026). Works on agentic AI, multi-agent systems, LLM memory, on-device ML, sensor fusion and trajectory prediction. PhD in Electrical & Computer Engineering, UT Austin (2022). 15+ papers at CVPR, ECCV, ICCV, WACV and IEEE TPAMI; 2,100+ citations; 1 patent.
 
 This site (https://abduallahmohamed.com) is a single-page app, so its HTML is mostly JavaScript. This file is the plain-text summary for AI agents and LLMs. Based in Redmond, WA. Open to research collaboration, speaking and advisory work in agentic AI, LLM memory, on-device ML and sensor systems.
 
